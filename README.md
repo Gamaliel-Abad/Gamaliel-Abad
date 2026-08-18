@@ -8,7 +8,9 @@
 
 <!--[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://tu-sitio.com) -->
 
-[![Ver CV](https://img.shields.io/badge/Curriculum_Vitae-Visualizar_PDF-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](aUN FALTA)
+<a href="https://github.com/Gamaliel-Abad/Gamaliel-Abad/blob/main/assets/Gamaliel%20Abad_CV.pdf" target="_blank">
+  <img src="https://img.shields.io/badge/Ver_CV-PDF-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Ver CV" />
+</a>
 
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=gamalielabad@gmail.com)
 
